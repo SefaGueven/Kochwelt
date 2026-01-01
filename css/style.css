@@ -1,0 +1,329 @@
+@font-face {
+  font-family: raleway;
+  src: url('./font/Raleway-VariableFont_wght.ttf') format('truetype');
+}
+
+body {
+  margin: 0; 
+  font-family: raleway;
+
+}
+
+
+/*    header      */
+header {
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  margin: 15px auto 0;
+  max-width: 1440px;
+  justify-content: space-between;
+}
+
+header img {
+  height: 100px;
+ 
+}
+
+header nav {
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  gap: 20px;
+}
+
+nav a {
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  color: gray;
+}
+
+nav a:hover,
+#active-page {
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-thickness: 5px;
+  color: green;
+}
+
+main {
+  flex: 1;
+}
+
+/*      menu mobile     */
+.menu-mobile {
+  position: absolute;
+  top: 100px;
+  right: 0;
+  flex-direction: column;
+  display: flex;
+  background-color: white;
+  border-radius: 0 0 0 15px;
+  padding: 30px;
+  transition: all 250ms;
+  box-shadow: 0px 0px 10px rgb(0, 95, 0);
+}
+
+.menu-mobile-closed {
+  display: none;
+  transform: translateX(100%);
+  box-shadow: none;
+}
+
+#burger-icon {
+  position: absolute;
+  top: 36px;
+  right: 24px;
+  height: 36px;
+  padding: 5px;
+}
+
+.featured {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  padding: 150px;
+  justify-content: center;
+}
+
+.featured img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: cover;
+
+}
+
+.featured-txt p {
+  margin-bottom: 50px;
+}
+
+.new {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightgray;
+  padding-bottom: 64px;
+}
+
+.new img {
+  width: 100%;
+  max-width: 300px;
+  height: 300px;
+  padding-left: 25px;
+  padding-right: 25px;
+
+}
+
+.item-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  max-width: 1440px;
+  width: 100%
+}
+
+
+.new-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.tips {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.tips img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
+
+.tips-txt {
+  padding-left: 25px;
+  padding-right: 25px;
+  max-width: 1440px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+
+
+
+.btn {
+  background-color: green;
+  color: white;
+  border: none;
+  font-size: 16px;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: rgb(0, 170, 0);
+  cursor: pointer;
+}
+
+
+/*      footer      */
+footer {
+  align-content: center;
+  height: 200px;
+  background-color: rgb(70, 65, 65);
+  bottom: 0;
+  width: 100%;
+
+
+}
+
+#footer-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: auto;
+  margin-right: auto;
+  width: 1440px;
+}
+
+#footer-icon-box {
+  display: flex;
+  gap: 16px;
+}
+
+#logo-white {
+  height: 100px;
+}
+
+#logo-small-white {
+  height: 60px;
+}
+
+
+
+/*      responsivity     */
+@media (max-width: 1550px) {
+
+  header ,
+  #footer-box {
+    width: 92.5vw;
+  }
+}
+
+@media (max-width: 1075px) {
+  .featured {
+    display: block;
+  }
+
+  .item-div {
+    display: block;
+    align-items: center;
+    justify-content: center;
+   
+  }
+}
+
+@media (max-width: 899px) {
+  header img {
+    height: 80px;
+  }
+}
+
+@media (min-width: 823px) {
+
+  #menu-mobile {
+    display: none;
+  }
+
+  #resp-menu {
+    display: none;
+  }
+
+  #burger-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 823px) {
+  .featured {
+    padding: 50px;
+  }
+
+  #menu-normal {
+    display: none;
+  }
+  
+
+  footer {
+    height: 150px;
+  }
+
+  #footer-box {
+    height: 80px;
+  }
+}
+
+@media (min-width: 600px) {
+  #logo-small-white {
+    display: none;
+  }
+}
+
+@media (max-width: 599px) {
+  .tips-txt {
+    display: block;
+  }
+
+  #logo-white {
+    display: none;
+  }
+
+  footer {
+    height: 125px;
+  }
+
+  #footer-box {
+    width: 70vw;
+  }
+}
+
+@media (max-width: 410px) {
+  .featured {
+    padding: 25px;
+  }
+
+  header img {
+    height: 50px;
+  }
+
+  #burger-icon {
+    position: absolute;
+    top: 24px;
+    height: 20px;
+  }
+}
+@media(max-width:380px){
+  .tips h2{
+    padding-left: 25px;
+  }
+  .new img {
+  height: auto;
+  width: 100%;
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .new{
+    padding:20px;
+  }
+}
+@media(min-width:1800px){
+footer{
+  position: fixed;
+}
+
+}

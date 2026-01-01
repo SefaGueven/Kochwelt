@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon" />
+  <script src="./scripts/script.js"></script>
+  <title>Home</title>
+</head>
+
+<body>
+  <div>
+    <header>
+      
+        <a href="index.html"><img src="./img/logo.png" alt="Kochwelt" /></a>
+        <nav id="menu-normal">
+          <a id="active-page" href="index.html">Start</a>
+          <a href="./Schupfnudelpfanne.html">Rezept des Tages</a>
+          <a href="contact.html">Kontakt</a>
+          <a href="./impressum.html">Impressum</a>
+          <a href="./datenschutz.html">Datenschutz</a>
+        </nav>
+        <img id="burger-icon" onclick="toggleRespMenu()" src="img/icons/menu_icon.svg" alt="menu">
+
+        <nav id="resp-menu" class="menu-mobile menu-mobile-closed">
+          <a onclick="toggleRespMenu()" href="./index.html">Start</a>
+          <a onclick="toggleRespMenu()" href="./Schupfnudelpfanne.html">Rezept des Tages</a>
+          <a onclick="toggleRespMenu()" href="./contact.html">Kontakt</a>
+          <a onclick="toggleRespMenu()" href="./impressum.html">Impressum</a>
+          <a onclick="toggleRespMenu()" href="./datenschutz.html">Datenschutz</a>
+        </nav>
+
+    </header>
+    <main>
+  
+      <figure class="featured">
+      <img src="img/rote-linsen-salat-mit-roter-bete.jpg">
+     
+      <figcaption class="featured-txt">
+        <h2>Rote Linsen-Salat mit Roter Bete Rezept und Servicertipp</h2>
+        <p>Tipp:Honig-Curry-Dressing mit geröstetem Kreuzkümmel das bringt Süße, Würze und Tiefe. 
+          Und: Die Linsen werden nicht einfach nur gekocht,
+          sondern in Gemüsebrühe gegart, was ihnen direkt mehr Geschmack verleiht.</p>  
+          <p>Extra-Kick:Ein paar Spritzer Orangensaft oder Granatapfelsirup im Dressing
+          bringen Frische und machen den Salat noch raffinierter.
+        </p>
+        <a class="btn" href="./LinsenSalat.html">Rezept öffnen</a>
+      
+      </figcaption>
+      </figure>
+   
+    
+
+    <div class="new">
+      <h2>Lust auf was neues?</h2>
+      <div class="item-div">
+        <div class="new-item">
+          <a href="./Schupfnudelpfanne.html"><img src="./img/croissant.jpg"></a>
+          <h3>Frische Croissant</h3>
+        </div>
+        <div class="new-item"> <a href="./LinsenSalat.html"><img src="./img/shake.jpg"></a>
+          <h3>Milk Shake</h3>
+        </div>
+        <div class="new-item"> <a href="./Schupfnudelpfanne.html"><img src="./img/wraps.jpg"></a>
+          <h3>Party Wraps mit Frischkäse</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="tips">
+      <h2>Asia Pfanne mit viel Gemüse</h2>
+      <div class="tips-txt">
+        <p>Tipp:
+          Ich mariniere das Fleisch oft schon am Vortag und die Menge von Sojasoße, 
+          Süß-Sauer-Soße Sambal Oelek kann man je nach Geschmack variieren. 
+          Mann kann die Pfanne auch mit Zuckerschoten, Sojasprossen oder anderem Gemüse variieren.</p>
+        <img src="img/wok.jpg">
+      </div>
+    </div>
+
+    <!--footer-->
+    <footer>
+      <div id="footer-box">
+        <a href="./index.html"><img id="logo-small-white" src="./img/logo_small-white.png" alt="logo small">
+          <img id="logo-white" src="./img/logo-white.png" alt="logo"></a>
+          <p>Fotos by <a href="http://www.freepik.com">Freepik</a></p>
+        <div id="footer-icon-box">
+          <a href="http://www.facebook.com"><img src="./img/icons/facebook_logo.svg" alt="facebook"></a>
+          <a href="http://www.instagram.com"><img src="./img/icons/instagram_logo.svg" alt="instagram"></a>
+          <a href="http://www.tripadvisor.com"><img src="./img/icons/tripadvisor_logo.svg" alt="tripadvisor"></a>
+        </div>
+      </div>
+      </main>
+    </footer>
+  </div>
+</body>
+
+</html>

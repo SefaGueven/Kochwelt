@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/seite/rezept1.css">
+    <link rel="shortcut icon" href="../img/logo.png" type="image/x-icon" />
+    <script src="../scripts/script.js"></script>
+    <title>Feine Schupfnudelpfanne mit Kürbis</title>
+</head>
+
+<body>
+    <header>
+        <div>
+          <a href="../index.html"><img src="../img/logo.png" alt="Kochwelt" /></a>
+          <nav id="menu-normal">
+            <a href="../index.html">Start</a>
+            <a id="active-page" href="#">Rezept des Tages</a>
+            <a href="../contact.html">Kontakt</a>
+            <a href="../impressum.html">Impressum</a>
+            <a href="../datenschutz.html">Datenschutz</a>
+          </nav>
+          <img id="burger-icon" onclick="toggleRespMenu()" src="./img/icons/menu_icon.svg" alt="menu">
+  
+          <nav id="resp-menu" class="menu-mobile menu-mobile-closed">
+            <a onclick="toggleRespMenu()" href="./index.html">Start</a>
+            <a onclick="toggleRespMenu()" href="./Schupfnudelpfanne.html">Rezept des Tages</a>
+            <a onclick="toggleRespMenu()" href="./contact.html">Kontakt</a>
+            <a onclick="toggleRespMenu()" href="./impressum.html">Impressum</a>
+            <a onclick="toggleRespMenu()" href="./datenschutz.html">Datenschutz</a>
+          </nav>
+        </div>
+      </header>
+    <div class="main">
+        <div class="inner-main">
+            <h1>Feine Schupfnudelpfanne mit Kürbis</h1>
+            <img src="../img/salad.jpg" alt="salad" class="header-img">
+            <div class="meta-data">
+                <p>15 Min.</p>
+                <p>simpel</p>
+                <p>28.09.2020</p>
+            </div>
+            <hr>
+            <div class="zutaten">
+                <p>Zutaten für</p>
+                <div class="input-div">
+                    <input type="number" value="4" min="1" max="10">
+                    <button class="btn" onclick="updateZutaten()">Portionen</button>
+                </div>
+            </div>
+        
+            <table class="zutaten-tbl">
+                <tr>
+                    <td id="nudel">1 Pck. HENGLEIN Feine Schupfnudeln</td>
+                </tr>
+                <tr>
+                    <td id="kürbis">600 g Hokkaidokürbis(se)</td>
+                </tr>
+                <tr>
+                    <td id="champignons">300 g Champignons</td>
+                </tr>
+                <tr>
+                    <td id="creme">50 g Crème fraîche</td>
+                </tr>
+                <tr>
+                    <td> Olivenöl</td>
+                </tr>
+                <tr>
+                    <td>Butter</td>
+                </tr>
+                <tr>
+                    <td> Salz und Pfeffer</td>
+                </tr>
+                <tr>
+                    <td>Paprikapulver</td>
+                </tr>
+                <tr>
+                    <td>Petersilie</td>
+                </tr>
+            </table>
+            <div class="zubereitung">
+                <h2>Zubereitung</h2>
+                <div class="meta-data">
+                    <p>ca.15 Minuten</p>
+                    <p>einfach</p>
+                </div>
+                <div class="zubereitung-txt">
+                    <p>Den Kürbis halbieren, entkernen, nochmals durchschneiden und in Spalten schneiden. Die
+                        Champignons halbieren.</p>
+                    <p>3 EL Öl in einer großen Pfanne erhitzen und die Kürbisspalten ca. 7 - 8 Minuten bei mittlerer
+                        Hitze anbraten. Jetzt die Champignons mit in die Pfanne geben. Die Kürbisspalten und Champignons
+                        nach weiteren 5 Min. aus der Pfanne nehmen und warmhalten.</p>
+                    <p>1 TL Butter und HENGLEIN Schupfnudeln in die Pfanne geben und ca. 5 Min.anbraten. Crème fraîche
+                        in einem Schälchen mit Salz, Pfeffer und Paprika würzen, verrühren und in der Pfanne mit den
+                        Nudeln vermengen. Das Gemüse wieder unter die Nudeln mischen und noch weitere 5 Min. bei
+                        mittlerer Hitze ziehen lassen. Petersilienblätter von den Stängeln zupfen, etwas klein hacken
+                        und ca. 1 TL davon über das Gericht streuen.</p>
+                </div>
+            </div>
+
+            <div class="profile-box">
+                <h3>Rezept erstellt von</h3>
+                <div class="profile">
+                    <img src="../img/profile.png" alt="profile">
+                    <p>Rene Stammen</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--footer-->
+    <footer>
+        <div id="footer-box">
+            <a href="../index.html"><img id="logo-small-white" src="../img/logo_small-white.png" alt="logo small">
+                <img id="logo-white" src="../img/logo-white.png" alt="logo"></a>
+            <div id="footer-icon-box">
+                <a href="http://www.facebook.com"><img src="../img/icons/facebook_logo.svg" alt="facebook"></a>
+                <a href="http://www.instagram.com"><img src="../img/icons/instagram_logo.svg" alt="instagram"></a>
+                <a href="http://www.tripadvisor.com"><img src="../img/icons/tripadvisor_logo.svg" alt="tripadvisor"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script>updateZutaten();</script>
+</html>
